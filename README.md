@@ -4,6 +4,8 @@ A 34-second vertical map animation of a simulated weekday commute to **Posta** a
 
 [Python source](animate_commute.py)
 
+![Animated weekday commute through Posta and Kariakoo](assets/dar-es-salaam-rush-hour.gif)
+
 ## 1. Set up Python and FFmpeg
 
 Use Python 3.10 or newer with the standard `venv` module. Install [FFmpeg](https://ffmpeg.org/download.html) with H.264 (`libx264`) support, add it to your PATH, and check that `ffmpeg -version` runs in your terminal.
