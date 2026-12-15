@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.commute-cache/
+output/
+Dar_es_Salaam_Rush_Hour_Posta_Kariakoo*.png
+Dar_es_Salaam_Rush_Hour_Posta_Kariakoo*.mp4
